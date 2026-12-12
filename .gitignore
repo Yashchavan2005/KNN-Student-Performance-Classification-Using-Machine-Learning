@@ -1,0 +1,17 @@
+# Python Cache Files
+__pycache__/
+*.pyc
+
+# Virtual Environment
+.venv/
+venv/
+
+# VS Code Settings
+.vscode/
+
+# PyCharm Settings
+.idea/
+
+# System Files
+.DS_Store
+Thumbs.db
